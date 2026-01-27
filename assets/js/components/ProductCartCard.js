@@ -52,3 +52,4 @@ export class ProductCartItem {
     return card;
   }
 }
+
