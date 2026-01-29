@@ -1,4 +1,5 @@
 :root{
+    /* color */
     --white: #eeefff;
     --border-white: #dee2e6;
     --black-smoky: #0d0d0d;
@@ -15,6 +16,7 @@
     --green-hover: rgb(24, 235, 101);
     --oranje-light: #ff9800;
 
+    /* letter spacing */
     --letter-spacing-xxs: 0.025rem;
     --letter-spacing-xs: 0.05rem;
     --letter-spacing-sm: 0.1rem;
@@ -25,6 +27,7 @@
     --letter-spacing-normal: normal;
     --letter-spacing-wide: 0.5rem;
 
+    /* font size */
     --fs-xxs: 0.6rem;
     --fs-xs: 0.75rem;
     --fs-sm: 0.8rem;
@@ -35,6 +38,7 @@
     --fs-xxl: 2rem;
     --fs-giant: 3.5rem;
     
+    /* font weight */
     --fw-100: 100;
     --fw-200: 200;
     --fw-300: 300;
@@ -49,6 +53,7 @@
     --fw-lighter: lighter;
     --fw-bolder: bolder;
 
+    /* gap */
     --gap-2xl: 2rem;
     --gap-xl: 1.5rem;
     --gap-l: 1rem;
@@ -56,9 +61,11 @@
     --gap-sm: .5rem;
     --gap-2sm: .25rem;
 
+    /* transform scale */
     --scale-sm: scale(1.05);
     --scale-m: scale(1.25);
 
+    /* transition duration */
     --transition-long: .6s;
     --transition-instant: 0s;
     --transition-fast: 0.2s ease-in-out;
@@ -71,16 +78,19 @@
     --ease-in-out: ease-in-out;
     --ease-linear: linear;
 
+    /* z index */
     --z-header: 100;
     --z-sidebar: 100;
     --z-tooltip: 300;
 
+    /* shadow  */
     --shadow-sm: 0 2px 4px rgba(0,0,0, .1);
     --shadow-md: 0 4px 4px rgba(0,0,0, .1);
     --shadow-lg: 0 0 12px rgba(0,0,0, .2);
     --shadow-pink: -2px 0 10px var(--pink);
     --shadow-black: 0 0 12px rgba(0,0,0, .5);
 
+    /* border-radius */
     --radius-xs: 0.225rem;
     --radius-sm: 0.5rem;
     --radius-md: 0.75rem;
@@ -89,6 +99,7 @@
     --radius-half: 50%;
     --radius-inherit: inherit;
 
+    /* border */
     --border-thin: 1px;
     --border-base: 2px;
     --border-thick: 3px;
@@ -97,6 +108,7 @@
     --border-dashed: dashed;
     --border-dotted: dotted;
 
+    /* padding */
     --space-inherit: inherit;
     --space-0: 0;
     --space-xxs: 0.1rem;
@@ -111,6 +123,7 @@
     --space-3xl: 2rem;
     --space-4xl: 4rem;
 
+    /* margin */
     --margin-0: 0;
     --margin-auto: auto;
     --margin-2sm: .25rem;
