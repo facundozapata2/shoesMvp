@@ -183,7 +183,7 @@ h1{
     width: 6rem;
     margin: var(--margin-auto);
     gap: var(--gap-sm);
-    outline: var(--border-thick) var(--border-solid) var(--blue-active);
+    outline: var(--border-thick) var(--border-solid) var(--blue);
     border-radius: var(--radius-lg);
     overflow: hidden;
 }

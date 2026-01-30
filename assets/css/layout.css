@@ -125,7 +125,7 @@
     background: var(--white);
     width: clamp(280px, 50%, 340px);
     height: clamp(100%, 100dvh, 100vh);
-    box-shadow: var(--shadow-black);
+    box-shadow: var(--shadow-blue);
 }
 
 .opening-hours{
