@@ -14,7 +14,7 @@
     --grey-bg: #555555;
     --green-light: #24c560;
     --green-hover: rgb(24, 235, 101);
-    --oranje-light: #ff9800;
+    --orange-light: #ff9800;
 
     /* letter spacing */
     --letter-spacing-xxs: 0.025rem;
@@ -62,11 +62,16 @@
     --gap-2sm: .25rem;
 
     /* transform scale */
+    /* better 1.05 instead of scale(1.05) only num
+    transform: var(--scale-m); NOT OK
+    transform: scale(var(--scale-sm)); OK
+    fix later
+    */
     --scale-sm: scale(1.05);
     --scale-m: scale(1.25);
 
     /* transition duration */
-    --transition-long: .6s;
+    /* --transition-long: .6s; */
     --transition-instant: 0s;
     --transition-fast: 0.2s ease-in-out;
     --transition-short: 0.3s ease-in-out;
@@ -173,5 +178,5 @@ button, input, select, option, textarea{
     cursor: pointer;
     border: var(--border-none);
     background: transparent;
-    outline: var(none);
+    outline: var(--border-none);
 }
