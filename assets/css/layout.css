@@ -2,7 +2,7 @@
 
 .wrapper{
     width: clamp(320px, 100%, 900px);
-    background: var(--white);
+    background: var(--color-gray-100);
     box-shadow: var(--shadow-lg);
 }
 
@@ -102,7 +102,7 @@
     grid-auto-rows: auto;
     gap: var(--gap-sm);
     padding: var(--space-l) var(--space-sm);
-    background: var(--pink-body-bg);
+    background: var(--color-gray-300);
     border-radius: var(--radius-md);
     width: 100%;    
     margin-bottom: var(--margin-sm);
@@ -111,7 +111,7 @@
 }
 
 .shopping-card__sidebar{
-    border-left: var(--border-thick) var(--border-solid) var(--pink);
+    border-left: var(--border-thick) var(--border-solid) var(--blue-active);
     padding-left: var(--space-sm);
     overflow-y: auto;
     overflow-x: hidden;
@@ -125,7 +125,7 @@
     background: var(--white);
     width: clamp(280px, 50%, 340px);
     height: clamp(100%, 100dvh, 100vh);
-    box-shadow: var(--shadow-pink);
+    box-shadow: var(--shadow-black);
 }
 
 .opening-hours{
@@ -141,7 +141,7 @@
     color: var(--white);
     font-weight: var(--fw-300);
     font-size: var(--fs-base);
-    background: var(--pink-light);
+    background: var(--blue-hover);
     overflow: hidden;
 }
 

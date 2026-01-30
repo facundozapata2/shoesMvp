@@ -15,6 +15,16 @@
     --green-light: #24c560;
     --green-hover: rgb(24, 235, 101);
     --orange-light: #ff9800;
+    --blue-active: #105D97;
+    --blue-hover: #0591AF;
+    /* neutral colors */
+    --color-white: #ffffff;
+    --color-black: #000000;
+    --color-gray-100: #f3f4f6;
+    --color-gray-300: #d1d5db;
+    --color-gray-500: #6b7280;
+    --color-gray-800: #1f2937;
+    --color-gray-900: #111827;
 
     /* letter spacing */
     --letter-spacing-xxs: 0.025rem;
@@ -94,7 +104,7 @@
     --shadow-lg: 0 0 12px rgba(0,0,0, .2);
     --shadow-pink: -2px 0 10px var(--pink);
     --shadow-black: 0 0 12px rgba(0,0,0, .5);
-    
+
     /* border-radius */
     --radius-xs: 0.225rem;
     --radius-sm: 0.5rem;
@@ -157,7 +167,8 @@ body{
     width: 100%;
     height: clamp(100%, 100dvh, 100vh);
     min-height: 100vh;
-    background: linear-gradient(to bottom,  var(--pink-soft), var(--pink-body-bg));
+    background: var(--color-gray-800);
+    /* background: linear-gradient(to bottom,  var(--pink-soft), var(--pink-body-bg)); */
     display: flex;
     justify-content: center;
     align-items: center;
